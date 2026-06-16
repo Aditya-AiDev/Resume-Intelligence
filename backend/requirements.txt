@@ -1,0 +1,6 @@
+flask
+flask-cors
+pdfminer3
+pandas
+pymysql
+werkzeug

@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'Lato', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Saira Stencil One', sans-serif;
+}
+
+.font-stencil {
+  font-family: 'Saira Stencil One', sans-serif;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+
+.dark body {
+  background: none;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #C4DFDF 0%, #D2E9E9 50%, #E3F4F4 100%);
+}
+
+.dark .gradient-bg {
+  background: linear-gradient(135deg, #404258 0%, #474E68 50%, #50577A 100%);
+}
+
+.gradient-primary {
+  background: linear-gradient(135deg, #C4DFDF 0%, #D2E9E9 60%, #E3F4F4 100%);
+}
+
+.dark .gradient-primary {
+  background: linear-gradient(135deg, #404258 0%, #474E68 60%, #50577A 100%);
+}
+
+.gradient-success {
+  background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+}
+
+.gradient-card {
+  background: linear-gradient(145deg, #F8F6F4 0%, #E3F4F4 100%);
+}
+
+.dark .gradient-card {
+  background: linear-gradient(145deg, #474E68 0%, #404258 100%);
+}
